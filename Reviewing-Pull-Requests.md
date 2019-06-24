@@ -16,7 +16,9 @@ you now have a successful merge of master and the pull request as newcopyofbranc
     merge newcopyofbranch into this branch
 
 
-![Example](/docs/images/pullrequest.gif)
+![Alt Text](docs/images/pullrequest.gif)
+
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
 
 
 
