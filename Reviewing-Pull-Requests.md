@@ -16,6 +16,9 @@ you now have a successful merge of master and the pull request as newcopyofbranc
     merge newcopyofbranch into this branch
 
 
+[pullrequestcheckout.gif]
+
+
 
 
 
